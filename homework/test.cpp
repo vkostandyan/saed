@@ -1,5 +1,5 @@
 #include <iostream>
-
+int b = 4;
 extern int a = 6    ;
 
 
